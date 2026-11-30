@@ -171,19 +171,20 @@ a {
   font-family: inherit;
 }
 
-/* HERO */
+/* HERO-SECTION */
 
 .hero {
   position: relative;
   width: 100%;
   max-width: 1600px;
-  min-height: 690px;
-  height: calc(100svh - 124px);
+  /* min-height: 690px; */
+  /* height: calc(100svh - 124px); */
   max-height: 1000px;
   margin: 16px auto 0;
   overflow: hidden;
-  background: #354b5a;
-  border-radius: 2px;
+  /* background: #354b5a; */
+  background-image: url();
+  border-radius: 0px;
   display: flex;
   justify-content: center;
   align-items: flex-end;
@@ -202,7 +203,7 @@ a {
       transparent 45%,
       rgba(10, 17, 27, .28) 100%
     ),
-    url("hero-artwork.jpg");
+    url("pelash-bg.png");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
