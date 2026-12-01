@@ -23,7 +23,7 @@
 body {
   background: var(--page);
   color: var(--text);
-  font-family: "DM Sans", sans-serif;
+  font-family: sans-serif;
   transition: background .35s, color .35s;
   min-height: 100vh;
 }
@@ -35,7 +35,7 @@ a {
 
 .page {
   min-height: 100vh;
-  padding: 24px;
+  padding: 0px;
 }
 
 /* NAVIGATION */
@@ -172,23 +172,27 @@ a {
 }
 
 /* HERO-SECTION */
+.mid-img{
+    position: absolute;
+    left: 20px;
+}
 
 .hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  isolation: isolate;
   position: relative;
   width: 100%;
   max-width: 1600px;
-  /* min-height: 690px; */
-  /* height: calc(100svh - 124px); */
+  min-height: 690px;
+  height: calc(100svh - 124px);
   max-height: 1000px;
-  margin: 16px auto 0;
+  /* margin: 16px auto 0; */
   overflow: hidden;
-  /* background: #354b5a; */
-  background-image: url();
+  background: url("IMAGE/PELASH-IMG.webp") center / cover no-repeat;
   border-radius: 0px;
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  isolation: isolate;
+  
 }
 
 /* Replace with your exported artwork */
