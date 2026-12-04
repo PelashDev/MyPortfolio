@@ -61,7 +61,11 @@ body {
   display: flex;
 }
 
-/* Hero */
+.mail-container{
+  padding: 0 20px;
+
+}
+/* HERO */
 .hero {
   position: relative;
   min-height: 100vh;
@@ -69,6 +73,7 @@ body {
   justify-content: center;
   align-items: flex-end;
   overflow: hidden;
+  background: url("Images/background.png") center / cover no-repeat;
 }
 
 .hero-img {
@@ -93,6 +98,16 @@ body {
   text-align: center;
   max-width: 1100px;
   padding: 0 20px 20px;
+}
+.hero-bottom{
+  position: absolute;
+  left: 90%;
+  bottom:5%;
+  opacity: 7;
+  letter-spacing: 2px;
+  color: var(--text);
+  font-size: 13px;
+
 }
 
 /* Mobile */
