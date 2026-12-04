@@ -38,3 +38,39 @@ document.addEventListener("keydown", event => {
     menuToggle.setAttribute("aria-expanded", "false");
   }
 })
+
+.hero {
+  min-height: 100vh;
+  background: url("IMAGE/bg.jpg") center / cover no-repeat;
+
+  /* Center .card in the middle of the background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  /* Anchor for the text inside .card */
+  position: relative;
+  width: 320px;
+  height: 220px;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-text {
+  /* Center text on top of the image inside .card */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+}
